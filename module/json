@@ -55,7 +55,7 @@
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/quocte.dex",
-        "status": true,
+        "status": false,
         "version": 1,
         "name": "Quốc Tế",
         "className": "QuocTe",
@@ -73,7 +73,7 @@
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/gavang24.dex",
-        "status": true,
+        "status": false,
         "version": 4,
         "name": "Gà Vàng 24h",
         "className": "GaVang24",
