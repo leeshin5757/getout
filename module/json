@@ -55,12 +55,12 @@
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/quocte.dex",
-        "status": false,
-        "version": 1,
+        "status": true,
+        "version": 2,
         "name": "Quốc Tế",
         "className": "QuocTe",
         "type": "Sport",
-        "sha256": "BDF1AF7BF53911F10F3B9AA7F662C9C27FB12A6BFF5692E2A6ADAA9B7CC65340"
+        "sha256": "311A66B673846F436BECB5D671A1B8F12EB200C06EEE15F042FF715AADD008CE"
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/gavang33.dex",
@@ -73,12 +73,12 @@
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/gavang24.dex",
-        "status": false,
-        "version": 4,
+        "status": true,
+        "version": 5,
         "name": "Gà Vàng 24h",
         "className": "GaVang24",
         "type": "Sport",
-        "sha256": "31CE5CC6896C97B382E11FDDEF9DF6227D9FB325EBD3097ED06B216AE510457D"
+        "sha256": "3EB2080B74C321AEE79A892353F35A7868B3AC8C97BEF8A1E648E64D4A3A2127"
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/khoga.dex",
@@ -154,7 +154,7 @@
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/antlive.dex",
-        "status": false,
+        "status": true,
         "version": 1,
         "name": "AntLive",
         "className": "AntLive",
@@ -181,12 +181,12 @@
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/xoilac.dex",
-        "status": false,
-        "version": 4,
+        "status": true,
+        "version": 5,
         "name": "Xôi Lạc",
         "className": "XoiLac",
         "type": "Sport",
-        "sha256": "8702897D4C621A5F65E2C7BB3C33817CDA41AB35ACCCA5E7735E060BE7755BF7"
+        "sha256": "565C6AAA58297E8B628C5E17FFF8B2EA19577FDD23C86943770A256A00CDA697"
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/review.dex",
