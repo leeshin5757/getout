@@ -181,7 +181,7 @@
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/xoilac.dex",
-        "status": true,
+        "status": false,
         "version": 4,
         "name": "Xôi Lạc",
         "className": "XoiLac",
