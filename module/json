@@ -54,6 +54,15 @@
         "sha256": "C3158790BD8D240BCA11318B57549AEE1A51D06AE510310D38CEA2FAD944F555"
     },
     {
+        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/quocte.dex",
+        "status": true,
+        "version": 1,
+        "name": "Quốc Tế",
+        "className": "QuocTe",
+        "type": "Sport",
+        "sha256": "BDF1AF7BF53911F10F3B9AA7F662C9C27FB12A6BFF5692E2A6ADAA9B7CC65340"
+    },
+    {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/gavang33.dex",
         "status": true,
         "version": 1,
@@ -65,11 +74,11 @@
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/gavang24.dex",
         "status": true,
-        "version": 3,
+        "version": 4,
         "name": "Gà Vàng 24h",
         "className": "GaVang24",
         "type": "Sport",
-        "sha256": "7736A8D4F708AB11681858DBD2DE21B9A3B3A8304769EF7800479DDD3444221E"
+        "sha256": "31CE5CC6896C97B382E11FDDEF9DF6227D9FB325EBD3097ED06B216AE510457D"
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/khoga.dex",
@@ -173,11 +182,11 @@
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/xoilac.dex",
         "status": true,
-        "version": 3,
+        "version": 4,
         "name": "Xôi Lạc",
         "className": "XoiLac",
         "type": "Sport",
-        "sha256": "DFB0C816932AAAC2BA6E7DBAB29450B071EFDD2CE0F37B8EE4CF0D6A0F15412"
+        "sha256": "8702897D4C621A5F65E2C7BB3C33817CDA41AB35ACCCA5E7735E060BE7755BF7"
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/review.dex",
