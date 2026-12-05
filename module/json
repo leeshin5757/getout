@@ -55,7 +55,7 @@
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/quocte.dex",
-        "status": false,
+        "status": true,
         "version": 1,
         "name": "Quốc Tế",
         "className": "QuocTe",
@@ -154,7 +154,7 @@
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/antlive.dex",
-        "status": true,
+        "status": false,
         "version": 1,
         "name": "AntLive",
         "className": "AntLive",
