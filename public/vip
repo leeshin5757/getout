@@ -3,6 +3,6 @@
   "versionCode": 14,
   "versionName": "VIP+F",
   "apkUrl": "https://github.com/leeshin5757/getout/releases/download/v1/getout.apk",
-  "sign": "U2FsdGVkX1+pP0MZcqotfCGpJl5dL4yIYbAeYaAMuGq1y5S5bptsH2th1GBEzE7cESYb2y8jCejWj7nAbTmWgO+EtzTSGZ4jcGRz0CGjL9VGDTf1q2VCBcriK8wb5UfuwGhJV/7lQn7S/7KiufIldIAx11NYjsDAIBoZ1YxK2Ax8Oo5x3s8Xxm9NjU5qDaL1OLjiTuQ1Retr0x0UfLYqXw==",
-  "log": "+ Fix lỗi load module trên Android 14.\n+ Thanh tiêu đề mới.\n+ Nâng cấp hệ thống Modules giúp việc chỉnh sửa, cập nhật các nguồn phát dễ dàng hơn.\n* Link download: https://bom.so/getout\n* Mã download: 9609311\n* Rất xin lỗi quý người dùng về nhứng sự cố update vừa qua!!!"
+  "sign": "U2FsdGVkX18RNsQqKybd5yQWBPipklcyRE96Lx2ockYSmz1hkveDXR3MgzCazPFMYevrDliwf61T3Hz5ZuukCTGUJxXOiSWBgcDsX0/9OsoaWaLG+Ih02T+g/S2dKpL6",
+  "log": "+ Fix lỗi load module trên Android 14.\n+ Thanh tiêu đề mới.\n+ Nâng cấp hệ thống Modules giúp việc chỉnh sửa, cập nhật các nguồn phát dễ dàng hơn.\n* Lưu ý: Các phiên bản cũ hơn sẽ dừng hoạt động vào tháng 1/2027.\n* Link download: https://bom.so/getout\n* Mã download: 9609311\n* Rất xin lỗi quý người dùng về nhứng sự cố update vừa qua!!!\n"
 }
