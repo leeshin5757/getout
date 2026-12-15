@@ -1,236 +1,92 @@
 [
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/cola.dex",
-        "status": true,
-        "version": 1,
-        "name": "CoLa",
-        "className": "CoLaTV",
-        "type": "Sport",
-        "sha256": "0B9FCFC74D7A68960C171382FFA701E239E672B4BDACA6E69D501A101B5B389E"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/socolive.dex",
-        "status": true,
-        "version": 1,
-        "name": "SoCoLive",
-        "className": "SoCoLive",
-        "type": "Sport",
-        "sha256": "E7FDBFEAB667436BFA91576AE4C9F994CA0759F64FEFA0B9ED72F29E4D85DBE5"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/btv.dex",
-        "status": true,
-        "version": 2,
-        "name": "BTV",
-        "className": "BTV",
-        "type": "Sport",
-        "sha256": "CEF83B6D61849D6559CB107FE27AB628B9F16981E44448516E296FFB908F712F"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/changtv.dex",
-        "status": true,
-        "version": 2,
-        "name": "Choáng",
-        "className": "ChangTV",
-        "type": "Sport",
-        "sha256": "5B56D4D4ACA1D40ABC045E38A675AAD51ED338E34C6A544AE533B0B00DD18ABA"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/klive.dex",
-        "status": true,
-        "version": 1,
-        "name": "K-Live",
-        "className": "KLive",
-        "type": "Sport",
-        "sha256": "900A0DD5BE2694635D8735E241276FB75EA49B4AD76F84AC7A42DF4B1177F3DF"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/biaom.dex",
-        "status": true,
-        "version": 2,
-        "name": "Bia Ôm",
-        "className": "BiaOm",
-        "type": "Sport",
-        "sha256": "C3158790BD8D240BCA11318B57549AEE1A51D06AE510310D38CEA2FAD944F555"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/quocte.dex",
-        "status": true,
-        "version": 2,
-        "name": "Quốc Tế",
-        "className": "QuocTe",
-        "type": "Sport",
-        "sha256": "311A66B673846F436BECB5D671A1B8F12EB200C06EEE15F042FF715AADD008CE"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/gavang33.dex",
-        "status": true,
-        "version": 1,
-        "name": "Gà Vàng 333",
-        "className": "GaVang333",
-        "type": "Sport",
-        "sha256": "E0490D81A02A3ACBEC90D12539782AC3215C867E82E596900D9264F39A53BEB9"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/gavang24.dex",
-        "status": true,
-        "version": 5,
-        "name": "Gà Vàng 24h",
-        "className": "GaVang24",
-        "type": "Sport",
-        "sha256": "3EB2080B74C321AEE79A892353F35A7868B3AC8C97BEF8A1E648E64D4A3A2127"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/khoga.dex",
-        "status": true,
-        "version": 2,
-        "name": "Khô Gà",
-        "className": "KhoGa",
-        "type": "Sport",
-        "sha256": "FF36585F7BF0D45F02897B0DD4D6FF3915170A9304C09CBE095F6086FCB01896"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/nembien.dex",
-        "status": true,
-        "version": 1,
-        "name": "Ném Biên",
-        "className": "NemBien",
-        "type": "Sport",
-        "sha256": "9AD16C2F80357BAF77F0DAD87706F11864EAA6C88A0D2DF020B57B00BCE5E6D8"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/phalang.dex",
-        "status": true,
-        "version": 2,
-        "name": "Pha Lang",
-        "className": "PhaLang",
-        "type": "Sport",
-        "sha256": "5E73A9AACC1B2AC35C3DEEE638C689DBDDDFB195DB99B9DAF81DC9BBD0A987D4"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/saoke.dex",
-        "status": true,
-        "version": 2,
-        "name": "SaoKe",
-        "className": "SaoKe",
-        "type": "Sport",
-        "sha256": "0F563E90A9B11734B547B5C3D37FAB8CE0684B56AD19F8B31FE2F2A8D3BCDC8B"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/s8.dex",
-        "status": true,
-        "version": 2,
-        "name": "S8",
-        "className": "S8TV",
-        "type": "Sport",
-        "sha256": "E236E31632701C25E90CE735186A24D9774F835C7891B6A53E6BE821A4D610C5"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/vsc.dex",
-        "status": true,
-        "version": 3,
-        "name": "VSC",
-        "className": "VSC",
-        "type": "Sport",
-        "sha256": "1FE3EBC1D0979D32EB08616C26413546409914033BA7189AC0F83D1FA04E6263"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/xoigac.dex",
-        "status": true,
-        "version": 1,
-        "name": "Xôi Gấc",
-        "className": "XoiGac",
-        "type": "Sport",
-        "sha256": "C7E4DD4F733EAB2B61752BF4D00FF7BC4048DF1D1286B31074E401121ED0AB85"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/trada.dex",
-        "status": false,
-        "version": 1,
-        "name": "Trà Đá",
-        "className": "TraDa",
-        "type": "Sport",
-        "sha256": "BC18CD2D4ADD83000B44A2FFB3E2740D20B075429BCDF359C3625A4BB445A804"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/antlive.dex",
-        "status": true,
-        "version": 1,
-        "name": "AntLive",
-        "className": "AntLive",
-        "type": "Sport",
-        "sha256": "0E75C5625BD748BA572A9F6002C24D4FA0107FC35CDE18C4AF5B1B66BE68AF83"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/chuoichien.dex",
-        "status": true,
-        "version": 3,
-        "name": "Chuối Chiên",
-        "className": "ChuoiChien",
-        "type": "Sport",
-        "sha256": "CB9AD62CABE1CB6DF2D1701680DC6278B2F0FF1D9A68FF9745946497512473F8"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/giovang.dex",
-        "status": true,
-        "version": 3,
-        "name": "Giờ Vàng",
-        "className": "GioVang",
-        "type": "Sport",
-        "sha256": "B89A708A0D57ED1C3BA4A19A5ECDC033A5D7A7C15D768E76C2DB00092AF0A5BF"
-    },
-    {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/xoilac.dex",
         "status": true,
-        "version": 5,
+        "version": 6,
         "name": "Xôi Lạc",
         "className": "XoiLac",
         "type": "Sport",
-        "sha256": "565C6AAA58297E8B628C5E17FFF8B2EA19577FDD23C86943770A256A00CDA697"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/review.dex",
-        "status": true,
-        "version": 2,
-        "name": "Xem Lại",
-        "className": "ReView",
-        "type": "HighLight",
-        "sha256": "C0CE16A28AF0AE85CFE94ACE201403ED19217170BBF6F33523D85FE305994E09"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/review2.dex",
-        "status": true,
-        "version": 1,
-        "name": "Xem Lại - TV",
-        "className": "ReView2",
-        "type": "HighLight",
-        "sha256": "AECF304160AC411496D02EEFB62C41C59F908F21660CD975F8B7507C393F2850"
+        "sha256": "B9305CCC5FEADF239F2BBD7B8673B97DD27433AA8C3819158DB9B40C51610512"
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/highlight.dex",
         "status": true,
-        "version": 1,
+        "version": 2,
         "name": "HighLightXL",
         "className": "HighLightXL",
         "type": "HighLight",
-        "sha256": "C28F1EB10770F1067CFF04DF2FEACC4A9134363AA4937F68112AB5C366D47DF0"
+        "sha256": "74858BFF5562D0BD6F239F5F434A17FD72AD457717946284016DA179C318AF2D"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/onplus.dex",
-        "status": false,
+        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/filmkk.dex",
+        "status": true,
         "version": 1,
-        "name": "OnPlus",
-        "className": "OnPlus",
-        "type": "HighLight",
-        "sha256": "7942288960FCF22E51EB29ED57F5FE4777F382FC4774DAE0A8EB033ED734446B"
+        "name": "KK Phim",
+        "className": "FilmKK",
+        "type": "Movie",
+        "sha256": "2AD422406D7FA6685BB3FED0BF65D9DCD7E709312D7D2490F1C675140B23039C"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/filmc.dex",
+        "status": true,
+        "version": 1,
+        "name": "Nguồn C",
+        "className": "FilmC",
+        "type": "Movie",
+        "sha256": "F8829C0621C0DF4A9075C85E59D16778AA2CC2732C558F30BE102E26723D76A8"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/film1080.dex",
+        "status": true,
+        "version": 1,
+        "name": "Phim 1080",
+        "className": "Film1080",
+        "type": "Movie",
+        "sha256": "102CBC5C0526BC011603723333F7D4B9B6F412948AA95AF6D46F634470B54A11"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/film20.dex",
+        "status": true,
+        "version": 2,
+        "name": "Xem 20",
+        "className": "Film20",
+        "type": "Movie",
+        "sha256": "A88B728CE24C82C1FC8DEBC88FC2F2AAA92A208F59FF7B53CDBD27AB4A79FC3D"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/filmchill.dex",
+        "status": true,
+        "version": 1,
+        "name": "Chill Phim",
+        "className": "FilmChill",
+        "type": "Movie",
+        "sha256": "11B41F91E9323CA038BDFA526B45CA593FA99D6B24DC348B1ABCA26E4D0FF9D1"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/filmblu.dex",
+        "status": true,
+        "version": 1,
+        "name": "BluPhim",
+        "className": "FilmBlu",
+        "type": "Movie",
+        "sha256": "5CA5EDFC004B861A1CAFCE0622CEE90FB47FA002154E600E05E3D506669B556D"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/filmviet.dex",
+        "status": true,
+        "version": 1,
+        "name": "Phim Viet",
+        "className": "FilmViet",
+        "type": "Movie",
+        "sha256": "546D2A3140CB153B1CD57602BA83468F0C5C362207755387A7DB8ECE921335DB"
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/tvapp.dex",
         "status": true,
-        "version": 1,
+        "version": 2,
         "name": "TVApp",
         "className": "TVApp",
         "type": "TV",
-        "sha256": "F1044E1158BA5BDA8A5FC16D437378DBE1BF906449D371F07BF70EF82B2427BA"
+        "sha256": "2BB403CBC6677902716C3529E6B842CE73001C859FD2F80B72A35B244003F578"
     }
 ]
