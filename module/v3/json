@@ -1,11 +1,92 @@
 [
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/tvapp.dex",
+        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/xoilac.dex",
+        "status": true,
+        "version": 6,
+        "name": "Xôi Lạc",
+        "className": "XoiLac",
+        "type": "Sport",
+        "sha256": "B9305CCC5FEADF239F2BBD7B8673B97DD27433AA8C3819158DB9B40C51610512"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/highlight.dex",
+        "status": true,
+        "version": 2,
+        "name": "HighLightXL",
+        "className": "HighLightXL",
+        "type": "HighLight",
+        "sha256": "74858BFF5562D0BD6F239F5F434A17FD72AD457717946284016DA179C318AF2D"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/filmkk.dex",
         "status": true,
         "version": 1,
+        "name": "KK Phim",
+        "className": "FilmKK",
+        "type": "Movie",
+        "sha256": "2AD422406D7FA6685BB3FED0BF65D9DCD7E709312D7D2490F1C675140B23039C"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/filmc.dex",
+        "status": true,
+        "version": 1,
+        "name": "Nguồn C",
+        "className": "FilmC",
+        "type": "Movie",
+        "sha256": "F8829C0621C0DF4A9075C85E59D16778AA2CC2732C558F30BE102E26723D76A8"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/film1080.dex",
+        "status": true,
+        "version": 1,
+        "name": "Phim 1080",
+        "className": "Film1080",
+        "type": "Movie",
+        "sha256": "102CBC5C0526BC011603723333F7D4B9B6F412948AA95AF6D46F634470B54A11"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/film20.dex",
+        "status": true,
+        "version": 2,
+        "name": "Xem 20",
+        "className": "Film20",
+        "type": "Movie",
+        "sha256": "5B56D4D4ACA1D40ABC045E38A675AAD51ED338E34C6A544AE533B0B00DD18ABA"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/filmchill.dex",
+        "status": true,
+        "version": 1,
+        "name": "Chill Phim",
+        "className": "FilmChill",
+        "type": "Movie",
+        "sha256": "11B41F91E9323CA038BDFA526B45CA593FA99D6B24DC348B1ABCA26E4D0FF9D1"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/filmblu.dex",
+        "status": true,
+        "version": 1,
+        "name": "BluPhim",
+        "className": "FilmBlu",
+        "type": "Movie",
+        "sha256": "5CA5EDFC004B861A1CAFCE0622CEE90FB47FA002154E600E05E3D506669B556D"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/filmviet.dex",
+        "status": true,
+        "version": 1,
+        "name": "Phim Viet",
+        "className": "FilmViet",
+        "type": "Movie",
+        "sha256": "546D2A3140CB153B1CD57602BA83468F0C5C362207755387A7DB8ECE921335DB"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/tvapp.dex",
+        "status": true,
+        "version": 2,
         "name": "TVApp",
         "className": "TVApp",
         "type": "TV",
-        "sha256": "F1044E1158BA5BDA8A5FC16D437378DBE1BF906449D371F07BF70EF82B2427BA"
+        "sha256": "2BB403CBC6677902716C3529E6B842CE73001C859FD2F80B72A35B244003F578"
     }
 ]
