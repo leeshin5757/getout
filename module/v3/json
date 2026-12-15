@@ -81,7 +81,7 @@
         "sha256": "546D2A3140CB153B1CD57602BA83468F0C5C362207755387A7DB8ECE921335DB"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/tvapp.dex",
+        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/tvapp.dex",
         "status": true,
         "version": 2,
         "name": "TVApp",
