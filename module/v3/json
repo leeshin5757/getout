@@ -199,7 +199,7 @@
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/onplus.dex",
-        "status": false,
+        "status": true,
         "version": 12,
         "name": "OnPlus",
         "className": "OnPlus",
