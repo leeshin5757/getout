@@ -1,5 +1,5 @@
 {
-  "confirm": true,
+  "confirm": false,
   "versionCode": 15,
   "versionName": "VIP++",
   "apkUrl": "https://github.com/leeshin5757/getout/releases/download/v1/getout.apk",
