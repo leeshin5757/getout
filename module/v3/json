@@ -1,6 +1,6 @@
 [
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/xoilac.dex",
+        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/xoilac.dex",
         "status": true,
         "version": 6,
         "name": "Xôi Lạc",
@@ -9,7 +9,7 @@
         "sha256": "B9305CCC5FEADF239F2BBD7B8673B97DD27433AA8C3819158DB9B40C51610512"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/highlight.dex",
+        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/highlight.dex",
         "status": true,
         "version": 2,
         "name": "HighLightXL",
