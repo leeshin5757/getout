@@ -1,7 +1,7 @@
 [
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/cola.dex",
-        "status": false,
+        "status": true,
         "version": 113,
         "name": "CoLa",
         "className": "CoLaTV",
