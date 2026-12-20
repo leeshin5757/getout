@@ -69,7 +69,7 @@
         "name": "Gà Vàng 333",
         "className": "GaVang333",
         "type": "Sport",
-        "sha256": "E0490D81A02A3ACBEC90D12539782AC3215C867E82E596900D9264F39A53BEB9"
+        "sha256": "E0490D81A02A3ACBEC90D12539782AC3215C867E82E59690D9264F39A53BEB9"
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/cola.dex",
@@ -78,7 +78,7 @@
         "name": "Gà Vàng 24h",
         "className": "GaVang24",
         "type": "Sport",
-        "sha256": "3EB2080B74C321AEE79A892353F35A7868B3AC8C97BEF8A1E648E64D4A3A2127"
+        "sha256": "3EB2080B74C321AEE79A892353F35A7868B3AC8C97BEF8A1E68E64D4A3A2127"
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/cola.dex",
@@ -87,7 +87,7 @@
         "name": "Khô Gà",
         "className": "KhoGa",
         "type": "Sport",
-        "sha256": "FF36585F7BF0D45F02897B0DD4D6FF3915170A9304C09CBE095F6086FCB01896"
+        "sha256": "FF36585F7BF0D45F02897B0DD4D6FF3915170A9304C09CBE0956086FCB01896"
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/cola.dex",
@@ -96,7 +96,7 @@
         "name": "Ném Biên",
         "className": "NemBien",
         "type": "Sport",
-        "sha256": "9AD16C2F80357BAF77F0DAD87706F11864EAA6C88A0D2DF020B57B00BCE5E6D8"
+        "sha256": "9AD16C2F80357BAF77F0DAD87706F11864EAA6C88A0D2DF020B5B00BCE5E6D8"
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/cola.dex",
@@ -105,7 +105,7 @@
         "name": "Pha Lang",
         "className": "PhaLang",
         "type": "Sport",
-        "sha256": "5E73A9AACC1B2AC35C3DEEE638C689DBDDDFB195DB99B9DAF81DC9BBD0A987D4"
+        "sha256": "5E73A9AACC1B2AC35C3DEEE638C689DBDDDFB195DB99B9DAF81C9BBD0A987D4"
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/cola.dex",
@@ -114,7 +114,7 @@
         "name": "SaoKe",
         "className": "SaoKe",
         "type": "Sport",
-        "sha256": "0F563E90A9B11734B547B5C3D37FAB8CE0684B56AD19F8B31FE2F2A8D3BCDC8B"
+        "sha256": "0F563E90A9B11734B547B5C3D37FAB8CE0684B56AD19F8B31FE2FA8D3BCDC8B"
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/cola.dex",
@@ -123,7 +123,7 @@
         "name": "S8",
         "className": "S8TV",
         "type": "Sport",
-        "sha256": "E236E31632701C25E90CE735186A24D9774F835C7891B6A53E6BE821A4D610C5"
+        "sha256": "E236E31632701C25E90CE735186A24D9774F835C7891B6A53E6BE82A4D610C5"
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/cola.dex",
@@ -132,7 +132,7 @@
         "name": "VSC",
         "className": "VSC",
         "type": "Sport",
-        "sha256": "1FE3EBC1D0979D32EB08616C26413546409914033BA7189AC0F83D1FA04E6263"
+        "sha256": "1FE3EBC1D0979D32EB08616C26413546409914033BA7189AC0F83D1F04E6263"
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/cola.dex",
@@ -141,7 +141,7 @@
         "name": "Xôi Gấc",
         "className": "XoiGac",
         "type": "Sport",
-        "sha256": "C7E4DD4F733EAB2B61752BF4D00FF7BC4048DF1D1286B31074E401121ED0AB85"
+        "sha256": "C7E4DD4F733EAB2B61752BF4D00FF7BC4048DF1D1286B31074E40121ED0AB85"
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/cola.dex",
@@ -150,7 +150,7 @@
         "name": "Trà Đá",
         "className": "TraDa",
         "type": "Sport",
-        "sha256": "BC18CD2D4ADD83000B44A2FFB3E2740D20B075429BCDF359C3625A4BB445A804"
+        "sha256": "BC18CD2D4ADD83000B44A2FFB3E2740D20B075429BCDF359C3625A4B445A804"
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/cola.dex",
@@ -159,7 +159,7 @@
         "name": "AntLive",
         "className": "AntLive",
         "type": "Sport",
-        "sha256": "0E75C5625BD748BA572A9F6002C24D4FA0107FC35CDE18C4AF5B1B66BE68AF83"
+        "sha256": "0E75C5625BD748BA572A9F6002C24D4FA0107FC35CDE18C4AF5B1B66B68AF83"
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/cola.dex",
@@ -168,7 +168,7 @@
         "name": "Chuối Chiên",
         "className": "ChuoiChien",
         "type": "Sport",
-        "sha256": "CB9AD62CABE1CB6DF2D1701680DC6278B2F0FF1D9A68FF9745946497512473F8"
+        "sha256": "CB9AD62CABE1CB6DF2D1701680DC6278B2F0FF1D9A68FF974594649752473F8"
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/cola.dex",
@@ -177,7 +177,7 @@
         "name": "Giờ Vàng",
         "className": "GioVang",
         "type": "Sport",
-        "sha256": "B89A708A0D57ED1C3BA4A19A5ECDC033A5D7A7C15D768E76C2DB00092AF0A5BF"
+        "sha256": "B89A708A0D57ED1C3BA4A19A5ECDC033A5D7A7C15D768E76C2DB0009AF0A5BF"
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/cola.dex",
@@ -186,7 +186,7 @@
         "name": "Xôi Lạc",
         "className": "XoiLac",
         "type": "Sport",
-        "sha256": "565C6AAA58297E8B628C5E17FFF8B2EA19577FDD23C86943770A256A00CDA697"
+        "sha256": "565C6AAA58297E8B628C5E17FFF8B2EA19577FDD23C86943770A256A0CDA697"
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/review.dex",
@@ -195,7 +195,7 @@
         "name": "Xem Lại",
         "className": "ReView",
         "type": "HighLight",
-        "sha256": "C0CE16A28AF0AE85CFE94ACE201403ED19217170BBF6F33523D85FE305994E09"
+        "sha256": "C0CE16A28AF0AE85CFE94ACE201403ED19217170BBF6F33523D85F305994E09"
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/review2.dex",
@@ -204,7 +204,7 @@
         "name": "Xem Lại - TV",
         "className": "ReView2",
         "type": "HighLight",
-        "sha256": "AECF304160AC411496D02EEFB62C41C59F908F21660CD975F8B7507C393F2850"
+        "sha256": "AECF304160AC411496D02EEFB62C41C59F908F21660CD975F8B7507393F2850"
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/highlight.dex",
@@ -213,7 +213,7 @@
         "name": "HighLightXL",
         "className": "HighLightXL",
         "type": "HighLight",
-        "sha256": "C28F1EB10770F1067CFF04DF2FEACC4A9134363AA4937F68112AB5C366D47DF0"
+        "sha256": "C28F1EB10770F1067CFF04DF2FEACC4A9134363AA4937F68112ABC366D47DF0"
     },
     {
         "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/onplus.dex",
